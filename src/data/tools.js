@@ -7,7 +7,7 @@ import { SIZE_PRESETS } from './size-presets.js';
 export const SITE = {
   name: 'Private PDF',
   origin: 'https://pdf.vivekbhange.tech',
-  repo: 'https://github.com/vivekbhange-hub/pdf-tools',
+  repo: 'https://github.com/vivekbhange/pdf-tools',
   author: 'Vivek Bhange',
   authorUrl: 'https://vivekbhange.tech',
   hub: 'https://vivekbhange.tech/tools/pdf/',
